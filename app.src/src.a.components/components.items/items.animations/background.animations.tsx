@@ -1,13 +1,13 @@
 import { useEffect, useRef } from 'react'
 import * as THREE from 'three'
 
-export default function BackgroundAnimation() {
-  const containerRef = useRef<HTMLDivElement>(null)
+const BackgroundAnimation = () => {
+  const containerRef = useRef<any>(null)
 
   useEffect(() => {
     const container = containerRef.current
     if (!container) return
-    let renderer: THREE.WebGLRenderer
+    let renderer: any
     try { renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true }) } catch { return }
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
     container.appendChild(renderer.domElement)
@@ -45,7 +45,7 @@ export default function BackgroundAnimation() {
     window.addEventListener('resize', resize)
     let pointerX = 0
     let pointerY = 0
-    const move = (event: PointerEvent) => { pointerX = event.clientX / window.innerWidth - 0.5; pointerY = event.clientY / window.innerHeight - 0.5 }
+    const move = (event: any) => { pointerX = event.clientX / window.innerWidth - 0.5; pointerY = event.clientY / window.innerHeight - 0.5 }
     window.addEventListener('pointermove', move)
     let frame = 0
     const animate = () => {
@@ -61,9 +61,9 @@ export default function BackgroundAnimation() {
       cancelAnimationFrame(frame)
       window.removeEventListener('resize', resize)
       window.removeEventListener('pointermove', move)
-      shape.geometry.dispose(); (shape.material as THREE.Material).dispose()
-      ring.geometry.dispose(); (ring.material as THREE.Material).dispose()
-      ringTwo.geometry.dispose(); (ringTwo.material as THREE.Material).dispose()
+      shape.geometry.dispose(); shape.material.dispose()
+      ring.geometry.dispose(); ring.material.dispose()
+      ringTwo.geometry.dispose(); ringTwo.material.dispose()
       renderer.dispose()
       container.removeChild(renderer.domElement)
     }
@@ -71,3 +71,5 @@ export default function BackgroundAnimation() {
 
   return <div className="hero-scene" ref={containerRef} aria-hidden="true" />
 }
+
+export default BackgroundAnimation

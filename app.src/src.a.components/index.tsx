@@ -1,5 +1,5 @@
-import React from 'react'
 import { createRoot } from 'react-dom/client'
+import React from 'react'
 import Main from './main'
 
 createRoot(document.querySelector('.main')!).render(

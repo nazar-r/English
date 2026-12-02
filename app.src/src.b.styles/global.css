@@ -78,24 +78,13 @@ body {
     margin: 0;
 }
 
-button,
-a {
-    font: inherit;
-}
-
-button {
+[role="button"] {
     cursor: pointer;
 }
 
-button:focus-visible,
-a:focus-visible {
+[role="button"]:focus-visible {
     outline: 3px solid var(--color-focus);
     outline-offset: 4px;
-}
-
-a {
-    color: inherit;
-    text-decoration: none;
 }
 
 .wrap {
@@ -129,11 +118,8 @@ a {
     letter-spacing: 0;
 }
 
-.brand span {
-    font-weight: 600;
-}
-
-.brand i {
+.brand-accent {
+    display: inline;
     font-style: normal;
     color: var(--color-brand-accent);
 }
@@ -143,7 +129,7 @@ a {
     gap: 40px;
 }
 
-.navigation button,
+.navigation-item,
 .back-top {
     border: 0;
     background: none;
@@ -153,7 +139,7 @@ a {
     padding: 10px 0;
 }
 
-.navigation button.active {
+.navigation-item.active {
     color: var(--color-navigation-active);
 }
 
@@ -216,7 +202,7 @@ a {
     pointer-events: none;
 }
 
-.hero-content button {
+.hero-content [role="button"] {
     pointer-events: auto;
 }
 
@@ -225,7 +211,7 @@ a {
 .hero-footer,
 .about-foot,
 .connection-foot,
-footer {
+.footer {
     font-size: 10px;
     letter-spacing: 0;
     font-weight: 700;
@@ -237,7 +223,7 @@ footer {
     gap: 10px;
 }
 
-.hero-eyebrow > span:last-child {
+.hero-online {
     margin-left: 24px;
     color: var(--color-hero-eyebrow);
 }
@@ -251,7 +237,7 @@ footer {
     flex: none;
 }
 
-.hero h1 {
+.hero-title {
     font-size: clamp(64px, 8.5vw, 132px);
     line-height: 1.04;
     letter-spacing: 0;
@@ -259,12 +245,22 @@ footer {
     font-weight: 700;
 }
 
-.hero h1 > span {
+.hero-title-subtitle {
     font-weight: 500;
 }
 
 .period {
     color: var(--color-period);
+    display: inline;
+    font-weight: 500;
+}
+
+.hero-arrow-icon {
+    font-size: 30px;
+}
+
+.icon {
+    line-height: 1;
 }
 
 .hero-bottom {
@@ -307,7 +303,7 @@ footer {
     color: var(--color-hero-footer);
 }
 
-.hero-footer span:last-child {
+.hero-footer-scroll {
     display: flex;
     align-items: center;
     gap: 15px;
@@ -335,10 +331,7 @@ footer {
     margin: 105px 0 120px;
 }
 
-.about h2,
-.features h2,
-.connection h2,
-.start h2 {
+.section-heading {
     font-size: clamp(43px, 5.6vw, 82px);
     line-height: 1.13;
     letter-spacing: 0;
@@ -346,9 +339,12 @@ footer {
     font-weight: 600;
 }
 
-.about h2 span,
-.features h2 span {
+.heading-accent {
     color: var(--color-heading-accent);
+}
+
+.heading-accent {
+    display: inline;
 }
 
 .about-copy {
@@ -379,6 +375,7 @@ footer {
     gap: 34px;
     font-size: 12px;
     font-weight: 700;
+    cursor: pointer;
 }
 
 .about-foot,
@@ -449,13 +446,14 @@ footer {
     font-weight: 700;
 }
 
-.feature-top svg {
+.feature-icon {
     width: 27px;
     height: 27px;
-    stroke-width: 1.5;
+    font-size: 27px;
+    line-height: 1;
 }
 
-.feature-card h3 {
+.feature-title {
     font-size: 21px;
     margin: 0 0 13px;
 }
@@ -492,7 +490,7 @@ footer {
     padding: 100px 0 110px;
 }
 
-.connection h2 span {
+.connection-heading-accent {
     color: var(--color-connection-heading);
 }
 
@@ -540,11 +538,12 @@ footer {
     font-weight: 700;
 }
 
-.conversation-header strong {
+.conversation-name {
     font-size: 13px;
+    font-weight: 700;
 }
 
-.conversation-header small {
+.conversation-status {
     display: flex;
     align-items: center;
     gap: 6px;
@@ -574,7 +573,7 @@ footer {
     background: var(--color-bubble-incoming);
 }
 
-.bubble small {
+.bubble-time {
     display: flex;
     justify-content: flex-end;
     align-items: center;
@@ -596,7 +595,7 @@ footer {
     margin-top: 18px;
 }
 
-.typing span {
+.typing div {
     width: 5px;
     height: 5px;
     background: var(--color-typing);
@@ -604,11 +603,11 @@ footer {
     animation: pulse 1.2s infinite;
 }
 
-.typing span:nth-child(2) {
+.typing div:nth-child(2) {
     animation-delay: .2s;
 }
 
-.typing span:nth-child(3) {
+.typing div:nth-child(3) {
     animation-delay: .4s;
 }
 
@@ -617,7 +616,7 @@ footer {
     color: var(--color-connection-footer);
 }
 
-.connection-foot span:last-child {
+.connection-foot > div:last-child {
     font-size: 18px;
     color: var(--color-connection-footer-accent);
 }
@@ -638,7 +637,7 @@ footer {
     animation: rotate 18s linear infinite;
 }
 
-.start h2 {
+.start .section-heading {
     margin: 22px 0;
 }
 
@@ -648,7 +647,7 @@ footer {
     font-size: 15px;
 }
 
-footer {
+.footer {
     border-top: 1px solid var(--color-footer-border);
     padding-top: 28px;
     display: flex;
@@ -684,10 +683,14 @@ footer {
     pointer-events: none;
 }
 
-.section-indicator div {
+.section-indicator-line {
     height: 42px;
     width: 1px;
     background: currentColor;
+}
+
+.section-indicator p {
+    margin: 0;
 }
 
 @keyframes float {
@@ -740,7 +743,7 @@ footer {
         display: flex;
     }
 
-    .navigation button {
+    .navigation-item {
         text-align: left;
         padding: 12px 0;
     }
@@ -768,7 +771,7 @@ footer {
         padding-top: 155px;
     }
 
-    .hero h1 {
+    .hero-title {
         font-size: clamp(47px, 9vw, 76px);
         margin: 42px 0 30px;
     }
@@ -796,10 +799,7 @@ footer {
         margin: 70px 0;
     }
 
-    .about h2,
-    .features h2,
-    .connection h2,
-    .start h2 {
+    .section-heading {
         font-size: clamp(38px, 7vw, 60px);
     }
 
@@ -834,12 +834,12 @@ footer {
         display: none;
     }
 
-    footer {
+    .footer {
         gap: 20px;
         flex-wrap: wrap;
     }
 
-    footer > span {
+    .footer-copy {
         order: 3;
         width: 100%;
     }
@@ -854,11 +854,11 @@ footer {
         font-size: 21px;
     }
 
-    .hero h1 {
+    .hero-title {
         font-size: 42px;
     }
 
-    .hero-eyebrow > span:last-child {
+    .hero-online {
         display: none;
     }
 
@@ -866,7 +866,7 @@ footer {
         font-size: 8px;
     }
 
-    .hero-footer span:last-child {
+    .hero-footer-scroll {
         gap: 5px;
     }
 
@@ -883,7 +883,7 @@ footer {
         gap: 8px;
     }
 
-    .start h2 {
+    .start .section-heading {
         font-size: 37px;
     }
 }
