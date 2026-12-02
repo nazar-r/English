@@ -16,13 +16,14 @@ export default function BackgroundAnimation() {
     camera.position.z = 12
     const group = new THREE.Group()
     scene.add(group)
-    const shape = new THREE.Mesh(new THREE.IcosahedronGeometry(2.15, 2), new THREE.MeshPhysicalMaterial({ color: 0xc3eb70, roughness: 0.25, metalness: 0.05, flatShading: true }))
+    const colors = getComputedStyle(container)
+    const shape = new THREE.Mesh(new THREE.IcosahedronGeometry(2.15, 2), new THREE.MeshPhysicalMaterial({ color: colors.getPropertyValue('--color-scene-shape').trim(), roughness: 0.25, metalness: 0.05, flatShading: true }))
     group.add(shape)
-    const ring = new THREE.Mesh(new THREE.TorusGeometry(3.1, 0.025, 12, 160), new THREE.MeshBasicMaterial({ color: 0x879a68 }))
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(3.1, 0.025, 12, 160), new THREE.MeshBasicMaterial({ color: colors.getPropertyValue('--color-scene-ring').trim() }))
     ring.rotation.x = 1.1
     ring.rotation.y = 0.3
     group.add(ring)
-    const ringTwo = new THREE.Mesh(new THREE.TorusGeometry(3.5, 0.012, 8, 160), new THREE.MeshBasicMaterial({ color: 0xb9c6a9 }))
+    const ringTwo = new THREE.Mesh(new THREE.TorusGeometry(3.5, 0.012, 8, 160), new THREE.MeshBasicMaterial({ color: colors.getPropertyValue('--color-scene-ring-secondary').trim() }))
     ringTwo.rotation.x = 1.1
     ringTwo.rotation.y = -0.5
     group.add(ringTwo)
