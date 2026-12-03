@@ -17,7 +17,7 @@ const BackgroundAnimation = () => {
     const group = new THREE.Group()
     scene.add(group)
     const colors = getComputedStyle(container)
-    const shape = new THREE.Mesh(new THREE.IcosahedronGeometry(2.15, 2), new THREE.MeshPhysicalMaterial({ color: colors.getPropertyValue('--color-scene-shape').trim(), roughness: 0.25, metalness: 0.05, flatShading: true }))
+    const shape = new THREE.Mesh(new THREE.IcosahedronGeometry(2.55, 2), new THREE.MeshPhysicalMaterial({ color: colors.getPropertyValue('--color-scene-shape').trim(), roughness: 0.25, metalness: 0.05, flatShading: true }))
     group.add(shape)
     const ring = new THREE.Mesh(new THREE.TorusGeometry(3.1, 0.025, 12, 160), new THREE.MeshBasicMaterial({ color: colors.getPropertyValue('--color-scene-ring').trim() }))
     ring.rotation.x = 1.1
@@ -38,7 +38,7 @@ const BackgroundAnimation = () => {
       camera.aspect = width / height
       camera.updateProjectionMatrix()
       group.position.x = width < 700 ? 1.3 : 2.8
-      group.position.y = width < 700 ? -1.6 : -0.1
+      group.position.y = width < 700 ? -1.6 : -0.5
       group.scale.setScalar(width < 700 ? 0.72 : 1)
     }
     resize()

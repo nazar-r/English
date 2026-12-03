@@ -18,9 +18,10 @@ const Header = () => {
                     <div className="brand-accent">.</div>
                 </div>
                 <div className={menuOpen ? 'navigation open' : 'navigation'} role="navigation" aria-label="Головна навігація">
-                    <div className={active === 'about' ? 'navigation-item active' : 'navigation-item'} role="button" tabIndex={0} onClick={() => navigateFromMenu('about')} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); navigateFromMenu('about') } }}>Про нас</div>
+                    <div className={active === 'about' ? 'navigation-item active' : 'navigation-item'} role="button" tabIndex={0} onClick={() => navigateFromMenu('about')} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); navigateFromMenu('about') } }}>Про викладача</div>
+                    <div className={active === 'features' ? 'navigation-item active' : 'navigation-item'} role="button" tabIndex={0} onClick={() => navigateFromMenu('features')} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); navigateFromMenu('features') } }}>Компетенції</div>
                     <div className={active === 'features' ? 'navigation-item active' : 'navigation-item'} role="button" tabIndex={0} onClick={() => navigateFromMenu('features')} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); navigateFromMenu('features') } }}>Можливості</div>
-                    <div className={active === 'connection' ? 'navigation-item active' : 'navigation-item'} role="button" tabIndex={0} onClick={() => navigateFromMenu('connection')} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); navigateFromMenu('connection') } }}>Спілкування</div>
+                    <div className={active === 'connection' ? 'navigation-item active' : 'navigation-item'} role="button" tabIndex={0} onClick={() => navigateFromMenu('connection')} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); navigateFromMenu('connection') } }}>Час та Ціни</div>
                 </div>
                 <div className="header-cta" role="button" tabIndex={0} onClick={() => onNavigate('start')} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); onNavigate('start') } }}>
                     Почати

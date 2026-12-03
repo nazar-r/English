@@ -1,33 +1,31 @@
 import { lazy, Suspense } from 'react'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
-import '../src.b.styles/global.css'
+import '../src.b.styles/index.css'
 
 const Header = lazy(() => import('./components.items/items.header'))
 const SectionIndicator = lazy(() => import('./components.items/items.section.indicator'))
-const InitialPageContent = lazy(() => import('./components.pages/page.initial'))
+const StartPageContent = lazy(() => import('./components.pages/page.start'))
 const AboutPageContent = lazy(() => import('./components.pages/page.about'))
+const WelcomePageContent = lazy(() => import('./components.pages/page.welcome'))
 const FeaturesPageContent = lazy(() => import('./components.pages/page.features'))
 const ConnectionPageContent = lazy(() => import('./components.pages/page.connection'))
-const StartPageContent = lazy(() => import('./components.pages/page.start'))
 
-const router = createBrowserRouter([
-    {
-        path: '/:section?',
-        element: (
-            <Suspense fallback={null}>
-                <Header />
-                <div role="main">
-                    <InitialPageContent />
-                    <AboutPageContent />
-                    <FeaturesPageContent />
-                    <ConnectionPageContent />
-                    <StartPageContent />
-                </div>
-                <SectionIndicator />
-            </Suspense>
-        ),
-    },
-])
+const router = createBrowserRouter([{
+    path: '/:section?',
+    element: (
+    <Suspense fallback={null}>
+    <ul className="main-section">
+        <li className="main-section--item"><WelcomePageContent /></li>
+        <li className="main-section--item"><AboutPageContent /></li>
+        <li className="main-section--item"><FeaturesPageContent /></li>
+        <li className="main-section--item"><ConnectionPageContent /></li>
+        <li className="main-section--item"><StartPageContent /></li>
+    </ul>
+    <SectionIndicator />
+    <Header />
+    </Suspense>
+    ),
+}])
 
 const RouterRendering = () => {
     return <RouterProvider router={router} />

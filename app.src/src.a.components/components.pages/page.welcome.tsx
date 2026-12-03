@@ -1,13 +1,22 @@
-import BackgroundAnimation from '../components.items/items.animations/background.animations'
 import useNavigation from '../../src.b.extentions/items.navigation'
+import BackgroundAnimation from '../components.items/items.animations/background.animations'
 
-const InitialPageContent = () => {
-    const { navigate: onNavigate } = useNavigation()
+const WelcomePageContent = () => {
+    const navigateToPage = useNavigation()
 
-    return (
-        <div className="hero section" id="home" aria-labelledby="hero-title">
-            <BackgroundAnimation />
-            <div className="hero-content wrap">
+    return (<>
+        <div className="welcome-section" id="home">
+            <div className="welcome-section__article">
+                <div className="welcome-section__article--title">Good English!</div>
+                <div className="welcome-section__article--description">Онлайн-школа Богдани Рожаловської</div>
+            </div>
+            <div className="welcome-section__article-bottom">
+                {/* <div className="welcome-section__article-bottom--title">Вчись</div> */}
+                {/* <div className="welcome-section__article-bottom--title">Твори</div> */}
+                <div className="welcome-section__article-bottom--title">Ознайомитись<div className="welcome-section__article-bottom--button">↘</div></div>
+            </div>
+
+            {/* <div className="hero-content wrap">
                 <div className="hero-eyebrow">
                     <div className="status-dot" />
                     ПРОСТІР ДЛЯ СПРАВЖНІХ РОЗМОВ
@@ -17,7 +26,7 @@ const InitialPageContent = () => {
                     <div>
                         GOOD ENGLISH
                         <div className="period">.</div>
-                    </div>
+                        </div>
                     <div className="hero-title-subtitle">Навчайся легко!</div>
                 </div>
                 <div className="hero-bottom">
@@ -32,10 +41,11 @@ const InitialPageContent = () => {
                 <div className="hero-footer-scroll">
                     ГОРТАЙТЕ, ЩОБ ВІДКРИТИ
                     <div className="icon" aria-hidden="true">↓</div>
-                </div>
-            </div>
+                    </div>
+            </div> */}
         </div>
-    )
+        <BackgroundAnimation />
+    </>)
 }
 
-export default InitialPageContent
+export default WelcomePageContent
