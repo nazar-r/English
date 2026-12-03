@@ -74,3 +74,39 @@
     border: 2px solid black;
     transform: rotate(45deg);
 }
+
+@media (max-width: 650px) {
+    .welcome-section__article {
+        margin: calc(40vh - 40px) 0 0 0 !important;
+    }
+
+    .welcome-section__article--title {
+        font-size: 40px;
+    }
+
+    .welcome-section__article--description {
+        font-size: 16px;
+    }
+
+    .welcome-section__article-bottom {
+        margin: 10vh 0 0 0;
+    }
+}
+
+@media (max-width: 950px) {
+    .welcome-section__article {
+        margin: calc(50vh - 50px) 0 0 0;
+    }
+
+    .welcome-section__article--title {
+        font-size: 60px;
+    }
+
+    .welcome-section__article--description {
+        font-size: 18px;
+    }
+
+    .welcome-section__article-bottom {
+        margin: 15vh 0 0 0;
+    }
+}
