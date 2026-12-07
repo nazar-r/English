@@ -4,31 +4,20 @@ const StartPageContent = () => {
     const { navigate: onNavigate } = useNavigation()
 
     return (
-        <div className="start section" id="start">
-            <div className="wrap section-inner">
-                <div className="section-label">
-                    <div>04 / ПОЧНИ РОЗМОВУ</div>
-                    <div>ТУТ І ЗАРАЗ</div>
-                </div>
-                <div className="start-content">
-                    <div className="start-symbol">✳</div>
-                    <div className="section-heading" role="heading" aria-level={2}>Є що сказати?</div>
-                    <p>Найкращий момент написати — зараз.</p>
-                    <div className="pill-button dark-button" role="button" tabIndex={0} onClick={() => onNavigate('about')} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); onNavigate('about') } }}>
-                        Дізнатися більше
-                        <div className="icon" aria-hidden="true">↗</div>
+        <div className="section" id="start">
+            <div className="start-section">
+                <div className="start-section__content">
+                    <span className="start-section__sticker" aria-hidden="true">let's go!</span>
+                    <p className="start-section__intro">Твоя англійська починається тут</p>
+                    <div className="start-section__title" role="heading" aria-level={2}>Готові <span className="start-section__accent">знайомитись?</span></div>
+                    <p className="start-section__description">Почнімо з простого: дізнайся більше про мене та навчання.</p>
+                    <div className="start-section__link" role="button" tabIndex={0} onClick={() => onNavigate('about')} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); onNavigate('about') } }}>
+                        Дізнатися більше <span className="start-section__arrow" aria-hidden="true">↗</span>
                     </div>
                 </div>
-                <div className="footer">
-                    <div className="brand footer-brand" role="button" tabIndex={0} onClick={() => onNavigate('home')} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); onNavigate('home') } }}>
-                        Bohdana
-                        <div className="brand-accent">.</div>
-                    </div>
-                    <div className="footer-copy">СТВОРЕНО ДЛЯ БЛИЗЬКОСТІ © 2026</div>
-                    <div className="back-top" role="button" tabIndex={0} onClick={() => onNavigate('home')} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); onNavigate('home') } }}>
-                        НА ПОЧАТОК
-                        <div className="icon" aria-hidden="true">↗</div>
-                    </div>
+                <div className="start-section__footer">
+                    <p className="start-section__brand">Good English</p>
+                    <div className="start-section__back" role="button" tabIndex={0} onClick={() => onNavigate('home')} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); onNavigate('home') } }}>На початок ↑</div>
                 </div>
             </div>
         </div>

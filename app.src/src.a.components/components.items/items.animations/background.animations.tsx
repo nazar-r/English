@@ -37,33 +37,33 @@ const BackgroundAnimation = () => {
     const shape = new THREE.Group()
     group.add(shape)
     const cubeGeometry = new RoundedBoxGeometry(1, 1, 1, 3, 0.18)
-    ;[
-      { size: 2.6, x: 0, y: 0, z: 0 },
-      { size: 1.6, x: 2.2, y: 1.3, z: 0.6 },
-      { size: 1.0, x: -1.9, y: -1.7, z: 0.8 },
-    ].forEach(({ size, x, y, z }, i) => {
-      const cube = new THREE.Mesh(cubeGeometry, material)
-      cube.scale.setScalar(size)
-      cube.position.set(x, y, z)
-      cube.rotation.set(0.4 + x * 0.1, 0.5 + y * 0.1, 0.2)
-      cube.renderOrder = i
-      shape.add(cube)
-    })
- const ring = new THREE.Mesh(
-  new THREE.TorusGeometry(3.1, 0.012, 6, 96),
-  new THREE.MeshBasicMaterial({ color: colors.getPropertyValue('--color-scene-ring-secondary').trim() })
-)
-ring.rotation.x = 1.1
-ring.rotation.y = 0.3
-group.add(ring)
+      ;[
+        { size: 2.6, x: 0, y: 0, z: 0 },
+        { size: 1.6, x: 2.2, y: 1.3, z: 0.6 },
+        { size: 1.0, x: -1.9, y: -1.7, z: 0.8 },
+      ].forEach(({ size, x, y, z }, i) => {
+        const cube = new THREE.Mesh(cubeGeometry, material)
+        cube.scale.setScalar(size)
+        cube.position.set(x, y, z)
+        cube.rotation.set(0.4 + x * 0.1, 0.5 + y * 0.1, 0.2)
+        cube.renderOrder = i
+        shape.add(cube)
+      })
+    const ring = new THREE.Mesh(
+      new THREE.TorusGeometry(3.1, 0.012, 6, 96),
+      new THREE.MeshBasicMaterial({ color: colors.getPropertyValue('--color-scene-ring-secondary').trim() })
+    )
+    ring.rotation.x = 1.1
+    ring.rotation.y = 0.3
+    // group.add(ring)
 
-const ringTwo = new THREE.Mesh(
-  new THREE.TorusGeometry(3.5, 0.012, 6, 96),
-  new THREE.MeshBasicMaterial({ color: colors.getPropertyValue('--color-scene-ring-secondary').trim() })
-)
-ringTwo.rotation.x = 1.1
-ringTwo.rotation.y = -0.5
-group.add(ringTwo)
+    const ringTwo = new THREE.Mesh(
+      new THREE.TorusGeometry(3.5, 0.012, 6, 96),
+      new THREE.MeshBasicMaterial({ color: colors.getPropertyValue('--color-scene-ring-secondary').trim() })
+    )
+    ringTwo.rotation.x = 1.1
+    ringTwo.rotation.y = -0.5
+    // group.add(ringTwo)
     scene.add(new THREE.AmbientLight(0xffffff, 1.8))
     const light = new THREE.DirectionalLight(0xffffff, 3)
     light.position.set(-3, 5, 8)
@@ -78,7 +78,7 @@ group.add(ringTwo)
       camera.aspect = width / height
       camera.updateProjectionMatrix()
 
-      group.position.x = isMobile ? 3.2 : 2.8
+      group.position.x = isMobile ? 2.7 : 2.8
       group.position.y = isMobile ? -0.5 : -0.5
       group.scale.setScalar(isMobile ? 1 : 1)
     }

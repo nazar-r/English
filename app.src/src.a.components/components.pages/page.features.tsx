@@ -2,22 +2,18 @@ import FeatureCard from '../components.items/items.feature.card'
 
 const FeaturesPageContent = () => {
     return (
-        <div className="features section" id="features">
-            <div className="wrap section-inner">
-                <div className="section-label">
-                    <div>02 / МОЖЛИВОСТІ</div>
-                    <div>У ВСЬОМУ Є СЕНС</div>
-                </div>
-                <div className="features-heading">
-                    <div className="section-heading" role="heading" aria-level={2}>
-                        <div>Все для зв'язку.</div>
-                        <div className="heading-accent">І нічого зайвого.</div>
+        <div className="section" id="features">
+            <div className="features-section">
+                <div className="features-section__content">
+                    <p className="features-section__intro">Вчимося разом</p>
+                    <div className="features-section__title" role="heading" aria-level={2}>
+                        Англійська <span className="features-section__accent">для тебе.</span>
                     </div>
-                    <p>Маленькі деталі створюють великий комфорт.</p>
+                    <p className="features-section__description">Кожен крок — ближче до розмов без перекладача в голові.</p>
                 </div>
-                <div className="feature-grid">
+                <ul className="features-section__list" tabIndex={0} aria-label="Можливості навчання">
                     <FeatureCard />
-                </div>
+                </ul>
             </div>
         </div>
     )

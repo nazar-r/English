@@ -1,62 +1,48 @@
-import useNavigation from '../../src.b.extentions/items.navigation'
-
 const ConnectionPageContent = () => {
-    const { navigate: onNavigate } = useNavigation()
-
     return (
-        <div className="connection section" id="connection">
-            <div className="wrap section-inner">
-                <div className="section-label light-label">
-                    <div>03 / БЛИЖЧЕ ОДНЕ ДО ОДНОГО</div>
-                    <div>ЗАВЖДИ НА ЗВ'ЯЗКУ</div>
+        <div className="section" id="connection">
+            <div className="reviews-section">
+                <div className="reviews-section__content">
+                    <p className="reviews-section__intro">Слова, що надихають</p>
+                    <div className="reviews-section__title" role="heading" aria-level={2}>Історії <span className="reviews-section__accent">учнів.</span></div>
+                    <p className="reviews-section__description">Маленькі перемоги на шляху до великих розмов. Гортай, щоб прочитати більше.</p>
+                    <p className="reviews-section__disclaimer">Вигадані приклади відгуків. Фото ілюстративні.</p>
                 </div>
-                <div className="connection-grid">
-                    <div>
-                        <div className="section-heading" role="heading" aria-level={2}>
-                            <div>Твій світ.</div>
-                            <div className="connection-heading-accent">Твої люди.</div>
-                        </div>
-                        <p>Від «ти як?» до розмов до ранку. Є повідомлення, які змінюють цілий день.</p>
-                        <div className="pill-button light-button" role="button" tabIndex={0} onClick={() => onNavigate('start')} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); onNavigate('start') } }}>
-                            Залишатися на зв'язку
-                            <div className="icon" aria-hidden="true">↗</div>
-                        </div>
-                    </div>
-                    <div className="conversation" aria-label="Приклад розмови">
-                        <div className="conversation-header">
-                            <div className="avatar">М</div>
-                            <div>
-                                <div className="conversation-name">Марта</div>
-                                <div className="conversation-status">
-                                    <div className="status-dot" />
-                                    {' '}на зв'язку
-                                </div>
-                            </div>
-                            <div className="conversation-dots">•••</div>
-                        </div>
-                        <div className="bubble incoming">
-                            Привіт! Як твій день? ✨
-                            <div className="bubble-time">14:02</div>
-                        </div>
-                        <div className="bubble outgoing">
-                            Вже краще, бо ти написала ❤️
-                            <div className="bubble-time">
-                                14:03
-                                <div className="icon" aria-hidden="true">✓</div>
+                <ul className="reviews-section__list" tabIndex={0} aria-label="Приклади відгуків">
+                    <li className="reviews-section__card" tabIndex={0}>
+                        <span className="reviews-section__quote" aria-hidden="true">“</span>
+                        <p className="reviews-section__text">Раніше я довго підбирала слова, а тепер не боюся говорити. На заняттях можна помилятися і просто бути собою.</p>
+                        <div className="reviews-section__person">
+                            <img className="reviews-section__avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=80" alt="" loading="lazy" />
+                            <div className="reviews-section__author">
+                                <p className="reviews-section__name">Аня</p>
+                                <p className="reviews-section__detail">Приклад відгуку</p>
                             </div>
                         </div>
-                        <div className="bubble incoming">Тоді розповідай все!</div>
-                        <div className="typing">
-                            <div />
-                            <div />
-                            <div />
+                    </li>
+                    <li className="reviews-section__card" tabIndex={0}>
+                        <span className="reviews-section__quote" aria-hidden="true">“</span>
+                        <p className="reviews-section__text">Граматика нарешті перестала бути страшним словом. Подобається, що нове одразу можна використати в розмові.</p>
+                        <div className="reviews-section__person">
+                            <img className="reviews-section__avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=80" alt="" loading="lazy" />
+                            <div className="reviews-section__author">
+                                <p className="reviews-section__name">Максим</p>
+                                <p className="reviews-section__detail">Приклад відгуку</p>
+                            </div>
                         </div>
-                    </div>
-                </div>
-                <div className="connection-foot">
-                    <div>ДЛЯ ВСІХ ВАЖЛИВИХ «ПРИВІТ»</div>
-                    <div>♥</div>
-                </div>
+                    </li>
+                    <li className="reviews-section__card" tabIndex={0}>
+                        <span className="reviews-section__quote" aria-hidden="true">“</span>
+                        <p className="reviews-section__text">Уроки стали моїм часом для себе. Крок за кроком англійська звучить усе природніше, навіть у подорожах.</p>
+                        <div className="reviews-section__person">
+                            <img className="reviews-section__avatar" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=80" alt="" loading="lazy" />
+                            <div className="reviews-section__author">
+                                <p className="reviews-section__name">Софія</p>
+                                <p className="reviews-section__detail">Приклад відгуку</p>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
             </div>
         </div>
     )

@@ -63,17 +63,19 @@
 }
 
 .main-section--item {
-    width: 100%;
-    min-height: 100%;
+    position: relative;
+    width: 100vw;
+    height: 100vh;
     display: flex;
     flex-direction: column;
-    /* border: 3px solid green; */
+    overflow: hidden;
+    border: 3px solid green;
 }
 
 
 :root {
     --color-text: #292124;
-    --color-background: #f7f3f4;
+    --color-background:linear-gradient(135deg, #f8f2ed 0%, #eedbd8 100%);
     --color-focus: #983c4d;
     --color-header-border: rgba(41, 33, 36, .16);
     --color-brand-accent: #983c4d;
@@ -139,6 +141,7 @@
     font-family: Montserrat, sans-serif;
     color: var(--color-text);
     background: var(--color-background);
+    background-attachment: fixed;
     font-synthesis: none;
     scroll-behavior: smooth;
 }
@@ -252,6 +255,9 @@ body {
 
 .section {
     position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
     scroll-margin-top: 0;
 }
 
