@@ -8,7 +8,6 @@ const AboutPageContent = () => {
             <div className="about-section">
                 <div className="about-section__photo">
                     <img className="about-section__image" src="/DSC_5850.jpeg" alt="Богдана, викладачка англійської" loading="lazy" />
-                    <span className="about-section__sticker" aria-hidden="true">hello!</span>
                 </div>
                 <div className="about-section__content">
                     <div className="about-section__title" role="heading" aria-level={2}>

@@ -28,10 +28,11 @@
 }
 
 .welcome-section__accent {
-    top: 20%;
-    font-size: 35px;
+    top: 4%;
+    font-size: 50px;
     position: absolute;
     font-family: Caveat, sans-serif;
+    text-transform: lowercase !important;
     font-weight: 700;
     color: #983c4d;
 }
