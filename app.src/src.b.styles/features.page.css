@@ -1,6 +1,7 @@
 .features-section {
     width: 100vw;
     height: 100vh;
+    background: #f1efeb;
     padding: 48px 0 56px 7vw;
     display: flex;
     flex-direction: column;
@@ -57,7 +58,7 @@
     overscroll-behavior-x: contain;
     scroll-snap-type: x mandatory;
     scrollbar-width: thin;
-    scrollbar-color: #b66c7a transparent;
+    scrollbar-color: #983c4d transparent;
 }
 
 .features-section__list::-webkit-scrollbar {
@@ -67,7 +68,7 @@
 
 .features-section__list::-webkit-scrollbar-thumb {
     border-radius: 4px;
-    background: #b66c7a;
+    background: #983c4d;
 }
 
 .features-section__card {
@@ -81,12 +82,21 @@
     justify-content: center;
     gap: 12px;
     border-radius: 24px;
-    background: #f1efeb;
+    background: #abdeda;
     scroll-snap-align: start;
 }
 
 .features-section__card:nth-child(2) {
-    background: #abdeda;
+    background: #983c4d;
+}
+
+.features-section__card:nth-child(2) .features-section__symbol {
+    color: #abdeda;
+}
+
+.features-section__card:nth-child(2) .features-section__card-title,
+.features-section__card:nth-child(2) .features-section__card-description {
+    color: #f1efeb;
 }
 
 .features-section__card:nth-child(3) {

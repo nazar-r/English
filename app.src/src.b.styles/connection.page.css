@@ -1,6 +1,7 @@
 .reviews-section {
     width: 100vw;
     height: 100vh;
+    background: #abdeda;
     padding: clamp(24px, 5vh, 48px) 7vw clamp(24px, 5vh, 56px);
     display: flex;
     flex-direction: column;
@@ -106,7 +107,22 @@
 }
 
 .reviews-section__card:nth-child(2) {
-    background: #abdeda;
+    background: #983c4d;
+    scrollbar-color: #f1efeb transparent;
+}
+
+.reviews-section__card:nth-child(2)::-webkit-scrollbar-thumb {
+    background: #f1efeb;
+}
+
+.reviews-section__card:nth-child(2) .reviews-section__quote {
+    color: #abdeda;
+}
+
+.reviews-section__card:nth-child(2) .reviews-section__text,
+.reviews-section__card:nth-child(2) .reviews-section__name,
+.reviews-section__card:nth-child(2) .reviews-section__detail {
+    color: #f1efeb;
 }
 
 .reviews-section__card:nth-child(3) {

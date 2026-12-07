@@ -1,6 +1,8 @@
 .start-section {
+    --color-focus: #abdeda;
     width: 100vw;
     height: 100vh;
+    background: #983c4d;
     padding: 48px 7vw 32px;
     display: flex;
     flex-direction: column;
@@ -24,7 +26,7 @@
     display: grid;
     place-items: center;
     border-radius: 50%;
-    background: #abdeda;
+    background: #f1efeb;
     color: #983c4d;
     font-family: Caveat, cursive;
     font-size: 25px;
@@ -33,14 +35,14 @@
 
 .start-section__intro {
     margin: 0 0 10px;
-    color: #983c4d;
+    color: #abdeda;
     font-family: Caveat, cursive;
     font-size: 28px;
     font-weight: 600;
 }
 
 .start-section__title {
-    color: #292124;
+    color: #f1efeb;
     font-size: clamp(38px, 10vw, 64px);
     font-weight: 700;
     letter-spacing: -.06em;
@@ -48,13 +50,13 @@
 }
 
 .start-section__accent {
-    color: #983c4d;
+    color: #abdeda;
 }
 
 .start-section__description {
     max-width: 560px;
     margin: 16px 0 0;
-    color: #57484b;
+    color: #f1efeb;
     font-size: 16px;
     line-height: 1.55;
 }
@@ -66,8 +68,8 @@
     display: flex;
     align-items: center;
     gap: 20px;
-    border-bottom: 1px solid #983c4d;
-    color: #983c4d;
+    border-bottom: 1px solid #abdeda;
+    color: #abdeda;
     font-size: 15px;
     font-weight: 700;
 }
@@ -81,7 +83,7 @@
     justify-content: space-between;
     align-items: center;
     gap: 20px;
-    color: #983c4d;
+    color: #f1efeb;
     font-weight: 700;
 }
 
