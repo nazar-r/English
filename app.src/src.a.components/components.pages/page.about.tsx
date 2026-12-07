@@ -11,14 +11,35 @@ const AboutPageContent = () => {
                     <span className="about-section__sticker" aria-hidden="true">hello!</span>
                 </div>
                 <div className="about-section__content">
-                    <p className="about-section__intro">Приємно познайомитись!</p>
                     <div className="about-section__title" role="heading" aria-level={2}>
                         Привіт, я <span className="about-section__accent">Богдана.</span>
                     </div>
                     <p className="about-section__description">Я викладачка англійської. Допомагаю знайти свої слова — навіть коли здається, що знаєш тільки «London is the capital».</p>
-                    <p className="about-section__description">Бо Past Simple — не привід ускладнювати життя, а помилки — просто частина розмови.</p>
-                    <div className="about-section__link" role="button" tabIndex={0} onClick={() => onNavigate('features')} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); onNavigate('features') } }}>
-                        Дізнатись більше <span className="about-section__arrow" aria-hidden="true">↗</span>
+                    <div className="about-section__title-1" role="heading" aria-level={2}>
+                        Мої <span className="about-section__accent-1">цінності.</span>
+                    </div>
+                    <div className="about-section__values">
+                        <div className="about-section__value">
+                            <span className="about-section__number">1</span>
+                            <div className="about-section__value-content">
+                                <div className="about-section__value-title" role="heading" aria-level={3}>Підтримка</div>
+                                <p className="about-section__value-text">Помилки — частина навчання, а не привід мовчати.</p>
+                            </div>
+                        </div>
+                        <div className="about-section__value">
+                            <span className="about-section__number">2</span>
+                            <div className="about-section__value-content">
+                                <div className="about-section__value-title" role="heading" aria-level={3}>Твій темп</div>
+                                <p className="about-section__value-text">Рухаємося до твоїх цілей без зайвого поспіху.</p>
+                            </div>
+                        </div>
+                        <div className="about-section__value">
+                            <span className="about-section__number">3</span>
+                            <div className="about-section__value-content">
+                                <div className="about-section__value-title" role="heading" aria-level={3}>Жива мова</div>
+                                <p className="about-section__value-text">Вчимо те, що знадобиться у справжніх розмовах.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>

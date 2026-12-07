@@ -5,7 +5,6 @@ const FeaturesPageContent = () => {
         <div className="section" id="features">
             <div className="features-section">
                 <div className="features-section__content">
-                    <p className="features-section__intro">Вчимося разом</p>
                     <div className="features-section__title" role="heading" aria-level={2}>
                         Англійська <span className="features-section__accent">для тебе.</span>
                     </div>

@@ -1,131 +1,129 @@
 .welcome-section {
-    position: relative;
-    width: 100vw;
-    height: 100vh;
-    padding: max(80px, 12vh) 7vw 32px;
     display: flex;
-    align-items: center;
-    overflow: hidden;
+    padding: 0 10vw 0 10vw;
+    flex-direction: column;
+    width: 100%;
+    height: 100vh;
     z-index: 1;
 }
 
-.welcome-section * {
-    text-transform: none;
-}
-
-.welcome-section__content {
-    position: relative;
-    max-width: 680px;
-}
-
-.welcome-section__intro {
-    margin: 0 0 10px;
-    color: #983c4d;
-    font-family: Caveat, cursive;
-    font-size: 28px;
-    font-weight: 600;
-}
-
-.welcome-section__title {
-    color: #292124;
-    font-size: clamp(42px, 10vw, 72px);
+.welcome-section__article {
+    margin: calc(50vh - 95px) 0 0 0;
     font-weight: 700;
-    letter-spacing: -.06em;
-    line-height: 1;
+    animation: fadeRight 0.3s ease
+}
+
+.welcome-section__article--title {
+    position: relative;
+    font-size: 95px;
+    line-height: 0.9;
+
+}
+
+.welcome-section__article--description {
+    margin: 4vh 0 0 0;
+    font-size: 25px;
+    font-weight: 500;
 }
 
 .welcome-section__accent {
-    color: #983c4d;
-}
-
-.welcome-section__subtitle {
-    margin: clamp(12px, 2vh, 20px) 0 0;
-    color: #292124;
-    font-size: clamp(18px, 4vw, 24px);
-    font-weight: 700;
-}
-
-.welcome-section__description {
-    max-width: 520px;
-    margin: 12px 0 0;
-    color: #57484b;
-    font-size: 16px;
-    line-height: 1.55;
-}
-
-.welcome-section__actions {
-    margin-top: clamp(16px, 3vh, 28px);
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 16px 28px;
-}
-
-.welcome-section__link {
-    width: fit-content;
-    padding-bottom: 7px;
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    border-bottom: 1px solid #983c4d;
-    color: #983c4d;
-    font-size: 15px;
-    font-weight: 700;
-}
-
-.welcome-section__arrow {
-    font-size: 20px;
-}
-
-.welcome-section__secondary {
-    color: #57484b;
-    font-size: 15px;
-    font-weight: 700;
-}
-
-.welcome-section__sticker {
+    top: 20%;
+    font-size: 35px;
     position: absolute;
-    right: 8vw;
-    bottom: 7vh;
-    width: 72px;
-    aspect-ratio: 1;
-    display: none;
-    place-items: center;
-    border-radius: 50%;
-    background: #abdeda;
+    font-family: Caveat, sans-serif;
+    font-weight: 700;
     color: #983c4d;
-    font-family: Caveat, cursive;
-    font-size: 25px;
-    transform: rotate(12deg);
 }
 
-@media (min-height: 700px) {
-    .welcome-section__sticker {
-        display: grid;
+.welcome-section__accent-1 {
+}
+
+.welcome-section__article-bottom {
+    display: flex;
+    flex-direction: row;
+    opacity: 1;
+    margin: 22vh 0 0 0;
+    font-weight: 500;
+    transition: 0.2s;
+    animation: fadeRight 0.3s ease
+}
+
+.welcome-section__article-bottom--title {
+    display: flex;
+    flex-direction: row;
+    margin: 0 12vw 0 0;
+    transition: 0.1s;
+}
+
+.welcome-section__article-bottom--button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin: -10px 0 0 20px;
+    padding: 0 0 5px 0;
+    aspect-ratio: 1;
+    font-weight: 400 !important;
+    flex-shrink: 0;
+    font-size: 30px;
+    transition: 0.2s;
+}
+
+.welcome-section__article-bottom:hover {
+    cursor: pointer;
+    transform: translateY(-9px);
+}
+
+.welcome-section__article-bottom:hover .welcome-section__article-bottom--title {
+    font-weight: 600;
+}
+
+.welcome-section__article-bottom:hover .welcome-section__article-bottom--button {
+    font-weight: 200;
+    cursor: pointer;
+    width: 50px;
+    height: 50px;
+    margin: -14px 0 0 20px;
+    padding: 0 0 6px 0;
+    border: 2px solid black;
+    transform: rotate(45deg);
+}
+
+@media (max-width: 650px) {
+    .welcome-section__article {
+        margin: calc(40vh - 40px) 0 0 0 !important;
+    }
+
+    .welcome-section__article--title {
+        font-size: 53px !important;
+    }
+
+    .welcome-section__article--description {
+        font-size: 20px !important;
+    }
+
+    .welcome-section__article-bottom {
+        margin: 10vh 0 0 0;
     }
 }
 
-@media (min-width: 768px) {
-    .welcome-section {
-        padding: 100px 8vw 48px;
+@media (max-width: 950px) {
+    .welcome-section__article {
+        margin: calc(50vh - 50px) 0 0 0;
     }
 
-    .welcome-section__intro {
-        font-size: 36px;
+    .welcome-section__article--title {
+        font-size: 60px;
     }
 
-    .welcome-section__title {
-        font-size: clamp(64px, 7vw, 96px);
-    }
-
-    .welcome-section__description {
+    .welcome-section__article--description {
         font-size: 18px;
     }
 
-    .welcome-section__sticker {
-        right: 12vw;
-        bottom: 15vh;
-        width: 105px;
-        font-size: 34px;
+    .welcome-section__article-bottom {
+        margin: 15vh 0 0 0;
     }
 }

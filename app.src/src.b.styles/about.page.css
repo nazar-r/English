@@ -1,13 +1,23 @@
+.main-section--item:has(> #about) {
+    height: auto;
+    overflow: visible;
+}
+
+.section#about {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
 .about-section {
-    width: 100vw;
-    height: 100vh;
+    width: 100%;
+    min-height: 100vh;
     padding: clamp(16px, 5vh, 48px) 7vw clamp(20px, 5vh, 56px);
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
     gap: clamp(12px, 3vh, 30px);
-    overflow: hidden;
 }
 
 .about-section * {
@@ -65,7 +75,7 @@
 .about-section__title {
     margin: 0;
     color: #292124;
-    font-size: clamp(38px, 10vw, 64px);
+    font-size: 30px;
     font-weight: 700;
     letter-spacing: -.06em;
     line-height: 1;
@@ -81,6 +91,75 @@
     color: #57484b;
     font-size: 16px;
     line-height: 1.55;
+}
+
+.about-section__values {
+    --value-spacing: 5vh;
+    --value-number-size: 32px;
+    margin: 2vh 0 4vh 0;
+    padding: 0;
+}
+
+.about-section__title-1 {
+    margin: 8vh 0 0 0;
+    color: #292124;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -.06em;
+    line-height: 1;
+}
+
+.about-section__accent-1 {
+    color: #983c4d;
+}
+
+.about-section__value {
+    position: relative;
+    display: grid;
+    grid-template-columns: var(--value-number-size) minmax(0, 1fr);
+    gap: 12px;
+    margin: var(--value-spacing) 0 0 0;
+}
+
+.about-section__value:not(:last-child) {
+    padding-bottom: 16px;
+}
+
+.about-section__value:not(:last-child)::after {
+    position: absolute;
+    top: var(--value-number-size);
+    bottom: calc(-1 * var(--value-spacing));
+    left: calc((var(--value-number-size) - 1px) / 2);
+    width: 1px;
+    background: #983c4d;
+    content: '';
+}
+
+.about-section__number {
+    width: var(--value-number-size);
+    height: var(--value-number-size);
+    display: grid;
+    place-items: center;
+    border: 1px solid #983c4d;
+    border-radius: 50%;
+    background: #f1efeb;
+    color: #983c4d;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.about-section__value-title {
+    color: #292124;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.about-section__value-text {
+    margin: 4px 0 0;
+    color: #57484b;
+    font-size: 14px;
+    line-height: 1.4;
 }
 
 .about-section__link {

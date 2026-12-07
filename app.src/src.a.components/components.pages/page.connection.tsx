@@ -3,7 +3,6 @@ const ConnectionPageContent = () => {
         <div className="section" id="connection">
             <div className="reviews-section">
                 <div className="reviews-section__content">
-                    <p className="reviews-section__intro">Слова, що надихають</p>
                     <div className="reviews-section__title" role="heading" aria-level={2}>Історії <span className="reviews-section__accent">учнів.</span></div>
                     <p className="reviews-section__description">Маленькі перемоги на шляху до великих розмов. Гортай, щоб прочитати більше.</p>
                     <p className="reviews-section__disclaimer">Вигадані приклади відгуків. Фото ілюстративні.</p>
