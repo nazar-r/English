@@ -9,7 +9,7 @@ const StartPageContent = () => {
                 <div className="start-section__content">
                     <span className="start-section__sticker" aria-hidden="true">let's go!</span>
                     <div className="start-section__title" role="heading" aria-level={2}>Готові <span className="start-section__accent">знайомитись?</span></div>
-                    <p className="start-section__description">Почнімо з простого: дізнайся більше про мене та навчання.</p>
+                    <p className="start-section__description">Почни з моїх нотаток про англійську або обери формат занять, який відповідає твоїм цілям.</p>
                     <div className="start-section__link" role="button" tabIndex={0} onClick={() => onNavigate('about')} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); onNavigate('about') } }}>
                         Дізнатися більше <span className="start-section__arrow" aria-hidden="true">↗</span>
                     </div>

@@ -4,7 +4,6 @@ import '../src.b.styles/index.css'
 
 const Header = lazy(() => import('./components.items/items.header'))
 const SectionIndicator = lazy(() => import('./components.items/items.section.indicator'))
-const FluidBackground = lazy(() => import('./components.items/items.animations/background.animations'))
 const StartPageContent = lazy(() => import('./components.pages/page.start'))
 const AboutPageContent = lazy(() => import('./components.pages/page.about'))
 const WelcomePageContent = lazy(() => import('./components.pages/page.welcome'))
@@ -15,9 +14,6 @@ const router = createBrowserRouter([{
     path: '/:section?',
     element: (
         <Suspense fallback={null}>
-            <div className="fluid-bg">
-                <FluidBackground />
-            </div>
             <ul className="main-section">
                 <li className="main-section--item"><WelcomePageContent /></li>
                 <li className="main-section--item"><AboutPageContent /></li>

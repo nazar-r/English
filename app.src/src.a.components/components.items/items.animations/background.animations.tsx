@@ -78,9 +78,9 @@ group.add(ringTwo)
       camera.aspect = width / height
       camera.updateProjectionMatrix()
 
-      group.position.x = isMobile ? 3.2 : 2.8
+      group.position.x = isMobile ? 0.4 : 2.8
       group.position.y = isMobile ? -0.5 : -0.5
-      group.scale.setScalar(isMobile ? 1 : 1)
+      group.scale.setScalar(isMobile ? Math.min(1, width / height) : 1)
     }
 
     resize()

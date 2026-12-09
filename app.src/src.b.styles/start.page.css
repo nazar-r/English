@@ -1,13 +1,17 @@
 .start-section {
-    --color-focus: #abdeda;
-    width: 100vw;
-    height: 100vh;
-    background: #983c4d;
-    padding: 48px 7vw 32px;
     display: flex;
     flex-direction: column;
     justify-content: center;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 104px 24px 28px;
     overflow: hidden;
+    background:
+        radial-gradient(ellipse at 86% 20%, rgba(171, 222, 218, .24), transparent 32%),
+        radial-gradient(ellipse at 12% 90%, rgba(232, 201, 205, .18), transparent 38%),
+        linear-gradient(135deg, #762f3c, #983c4d 62%, #6d3440);
+    color: var(--color-paper);
 }
 
 .start-section * {
@@ -15,102 +19,177 @@
 }
 
 .start-section__content {
-    max-width: 720px;
+    max-width: 760px;
     margin: auto 0;
 }
 
 .start-section__sticker {
-    width: 75px;
+    display: grid;
+    width: 64px;
     margin-bottom: 20px;
     aspect-ratio: 1;
-    display: grid;
     place-items: center;
     border-radius: 50%;
-    background: #f1efeb;
-    color: #983c4d;
+    background: var(--color-mint);
+    box-shadow: 0 12px 30px rgba(41, 33, 36, .2);
+    color: var(--color-text);
     font-family: Caveat, cursive;
-    font-size: 25px;
-    transform: rotate(-12deg);
-}
-
-.start-section__intro {
-    margin: 0 0 10px;
-    color: #abdeda;
-    font-family: Caveat, cursive;
-    font-size: 28px;
-    font-weight: 600;
+    font-size: 20px;
+    transform: rotate(-10deg);
 }
 
 .start-section__title {
-    color: #f1efeb;
-    font-size: clamp(38px, 10vw, 64px);
+    color: var(--color-paper);
+    font-size: 40px;
     font-weight: 700;
-    letter-spacing: -.06em;
+    letter-spacing: -.07em;
     line-height: 1;
 }
 
 .start-section__accent {
-    color: #abdeda;
+    color: var(--color-mint);
 }
 
 .start-section__description {
-    max-width: 560px;
+    max-width: 570px;
     margin: 16px 0 0;
-    color: #f1efeb;
-    font-size: 16px;
-    line-height: 1.55;
+    color: rgba(241, 239, 235, .88);
+    font-size: 14px;
+    line-height: 1.7;
 }
 
 .start-section__link {
-    width: fit-content;
-    margin-top: 20px;
-    padding-bottom: 7px;
     display: flex;
     align-items: center;
-    gap: 20px;
-    border-bottom: 1px solid #abdeda;
-    color: #abdeda;
-    font-size: 15px;
+    gap: 14px;
+    width: fit-content;
+    margin-top: 30px;
+    padding: 0 0 8px;
+    border-bottom: 1px solid var(--color-mint);
+    color: var(--color-mint);
+    font-size: 13px;
     font-weight: 700;
+    transition: gap .25s ease, color .25s ease;
+}
+
+.start-section__link:hover {
+    gap: 26px;
+    color: var(--color-paper);
 }
 
 .start-section__arrow {
-    font-size: 20px;
+    font-size: 18px;
 }
 
 .start-section__footer {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    gap: 20px;
-    color: #f1efeb;
+    justify-content: space-between;
+    gap: 14px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(241, 239, 235, .28);
+    color: var(--color-paper);
     font-weight: 700;
+    font-size: 10px;
 }
 
 .start-section__brand {
     margin: 0;
     font-family: Caveat, cursive;
-    font-size: 24px;
+    font-size: 21px;
 }
 
 .start-section__back {
-    font-size: 14px;
+    font-size: 11px;
+    transition: color .2s ease;
 }
 
-@media (min-width: 768px) {
+.start-section__back:hover {
+    color: var(--color-mint);
+}
+
+@media (min-width: 450px) {
     .start-section {
-        padding: 48px 8vw;
+        padding: 112px 36px 32px;
     }
 
-    .start-section__intro {
-        font-size: 36px;
+    .start-section__sticker {
+        width: 70px;
+        font-size: 22px;
     }
 
     .start-section__title {
-        font-size: clamp(56px, 6vw, 86px);
+        font-size: 48px;
     }
 
     .start-section__description {
+        font-size: 15px;
+    }
+
+    .start-section__link {
+        font-size: 14px;
+    }
+
+    .start-section__brand {
+        font-size: 23px;
+    }
+}
+
+@media (min-width: 790px) {
+    .start-section {
+        padding: 120px 7vw 34px;
+    }
+
+    .start-section__title {
+        font-size: 60px;
+    }
+
+    .start-section__description {
+        font-size: 16px;
+    }
+
+    .start-section__footer {
+        gap: 20px;
+        padding-top: 20px;
+        font-size: 11px;
+    }
+}
+
+@media (min-width: 1000px) {
+    .start-section {
+        padding: 138px 8vw 40px;
+    }
+
+    .start-section__sticker {
+        width: 76px;
+        margin-bottom: 24px;
+        font-size: 24px;
+    }
+
+    .start-section__title {
+        font-size: 72px;
+    }
+
+    .start-section__description {
+        margin-top: 20px;
         font-size: 18px;
+    }
+
+    .start-section__link {
+        gap: 18px;
+        margin-top: 30px;
+        font-size: 14px;
+    }
+
+    .start-section__arrow {
+        font-size: 20px;
+    }
+
+    .start-section__brand {
+        font-size: 25px;
+    }
+
+    .start-section__back {
+        font-size: 11px;
     }
 }

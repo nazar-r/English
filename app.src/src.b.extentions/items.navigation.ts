@@ -31,7 +31,7 @@ const useNavigation = (observe = false) => {
             }
         }, { rootMargin: '-40% 0px -45% 0px' })
 
-        document.querySelectorAll('.section').forEach(section => observer.observe(section))
+        document.querySelectorAll('.main-section [id]').forEach(section => observer.observe(section))
 
         return () => observer.disconnect()
     }, [navigateTo, observe])
